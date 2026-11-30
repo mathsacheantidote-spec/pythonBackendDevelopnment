@@ -10,10 +10,40 @@ def index(request):
     #     'nationality' : 'indian',
     # }
     feature1 = Feature()
-    feature1.id =0 
+    feature1.id = 0 
     feature1.name = 'Wedding Website Making @NIET.'
-    feature1.details = 'We have wide range of wedding websites for all the couples of the college.'
-    return render(request ,'index.html' ,{'feature' : feature1} )
+    feature1.isTrue = 'True'
+    feature1.details = 'We have wide range of wedding websites for all the couples of the c.'
+
+    feature2 = Feature()
+    feature2.id = 1
+    feature2.name = 'This is a development server.'
+    feature2.isTrue = 'True'
+    feature2.details = 'see: https://docs.djangoproject.com/en/6.1/howto/deployment/.'
+
+    feature3 = Feature()
+    feature3.id = 2 
+    feature3.name = ' Do not use it in a production setting..'
+    feature3.isTrue = 'False'
+    feature3.details = ' Use a production WSGI or ASGI server instead.'
+
+    feature4 = Feature()
+    feature4.id = 3 
+    feature4.name = 'For more information on production servers.'
+    feature4.details = 'We have wide range of wedding websites for all the couples of the c.'
+    
+    
+    
+    feature5 = Feature()
+    feature5.id = 4 
+    feature5.name = 'SREYANSH DIXIT.'
+    feature5.isTrue = 'True'
+    feature5.details = 'PLEASE CONTACT AT THIS EMAIL FOR FURTHER WEB ROLES.'
+
+    features = [feature1, feature2, feature3, feature4, feature5]
+    
+
+    return render(request ,'index.html' ,{'features' : features} ) 
 
 def counter(request):
     text = request.POST['text']

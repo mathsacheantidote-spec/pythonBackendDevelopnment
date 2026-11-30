@@ -63,14 +63,19 @@
 
 
     <!-- Hero Start -->
+
+    
     <div class="container-fluid hero py-5 wow fadeIn" data-wow-delay="0.2s" id="home">
         <div class="container hero-content text-white">
             <div class="row">
+                
                 <div class="col-lg-9">
+                    {% for feature in features %}
                     <div class="btn btn-soft text-uppercase py-2 px-3" style="font-size: .75rem; letter-spacing: .15em;">
                         <i class="fa-solid fa-heart me-1"></i>
                         {{feature.name}}
                     </div>
+                       {% endfor %}
                     <h1 class="hero-title text-white mb-4">
                         Amelia
                         <span>&amp; James</span>
@@ -87,92 +92,22 @@
                             <i class="fa-solid fa-arrow-down ms-2"></i>
                         </a>
                     </div>
+                  
                 </div>
             </div>
         </div>
+          
         <a class="scroll-indicator" href="#story" aria-label="Scroll to story">
             Scroll
             <i class="fa-solid fa-chevron-down"></i>
         </a>
     </div>
+ 
     <!-- Hero End -->
 
 
     <!-- Story Start -->
-    <div class="container-fluid story py-5" id="story">
-        <div class="container py-5">
-            <div class="row align-items-center g-5">
-            <div class="col-lg-6 wow fadeIn" data-wow-delay="0.2s">
-                <img class="img-fluid w-100 rounded" src="{% static 'img/about.jpg' %}" alt="">
-            </div>
-            <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
-                <div class="story-card position-relative bg-white rounded p-4 p-sm-5">
-                    <span class="section-label">Our Story</span>
-                    <h1 class="display-1 mb-4">It started with a <span class="text-gradient">hello.</span></h1>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus dolor felis, varius eget placerat non, mattis egestas odio. Interdum et malesuada fames ac ante ipsum primis in faucibus.</p>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus dolor felis, varius eget placerat non, mattis egestas odio. Interdum et malesuada fames ac ante ipsum primis in faucibus.</p>
-                    <div class="story-meta d-flex flex-wrap gap-3 text-uppercase mt-4">
-                        <span><i class="fa-regular fa-heart me-1"></i> 7 years together</span>
-                        <span><i class="fa-solid fa-ring me-1"></i> Engaged 2045</span>
-                    </div>
-                </div>
-            </div>
-
-            </div>
-        </div>
-    </div>
-    <!-- Story End -->
-
-
-    <!-- Event Start -->
-    <div class="container-fluid bg-white py-5" id="event">
-        <div class="container py-5">
-            <div class="row mb-5">
-                <div class="col-lg-7 wow fadeIn" data-wow-delay="0.2s">
-                    <span class="section-label">The Celebration</span>
-                    <h2 class="display-1 mb-4">A day made for <span class="text-gradient">togetherness.</span></h2>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus dolor felis, varius eget placerat non, mattis egestas odio. Interdum et malesuada fames.</p>
-                </div>
-            </div>
-            <div class="row g-4">
-                <div class="col-md-4 wow fadeIn" data-wow-delay="0.2s">
-                    <div class="event-item rounded h-100">
-                        <div class="btn-square btn-gradient mb-4">
-                            <i class="fa-regular fa-calendar"></i>
-                        </div>
-                        <h3 class="mb-3">Date &amp; Time</h3>
-                        <p><strong>Saturday, 01 January 2045</strong></p>
-                        <p>Guests arrive · 4:30 PM</p>
-                        <p>Ceremony · 5:00 PM</p>
-                        <p class="mb-0">Dinner &amp; dancing · 7:00 PM</p>
-                    </div>
-                </div>
-                <div class="col-md-4 wow fadeIn" data-wow-delay="0.4s">
-                    <div class="event-item rounded h-100">
-                        <div class="btn-square btn-gradient mb-4">
-                            <i class="fa-solid fa-location-dot"></i>
-                        </div>
-                        <h3 class="mb-3">Venue</h3>
-                        <p><strong>Rosewood Garden</strong></p>
-                        <p>18 Garden Lane</p>
-                        <p>Brookfield, New York</p>
-                        <p class="mb-0">Outdoor ceremony · Indoor reception</p>
-                    </div>
-                </div>
-                <div class="col-md-4 wow fadeIn" data-wow-delay="0.6s">
-                    <div class="event-item rounded h-100">
-                        <div class="btn-square btn-gradient mb-4">
-                            <i class="fa-solid fa-wand-magic-sparkles"></i>
-                        </div>
-                        <h3 class="mb-3">Dress Code</h3>
-                        <p><strong>Garden Formal</strong></p>
-                        <p>Soft colors, elegant silhouettes, and comfortable shoes for dancing.</p>
-                        <p class="mb-0">Bring a light layer for the evening breeze.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
+    
     <!-- Event End -->
 
 
@@ -223,9 +158,15 @@
         <div class="container py-5">
             <div class="row mb-5">
                 <div class="col-lg-7 wow fadeIn" data-wow-delay="0.2s">
-                    <span class="section-label">Little Moments</span>
-                    <h1 class="display-1 mb-4">A few memories before the <span class="text-gradient">big day.</span></h1>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus dolor felis, varius eget placerat non, mattis egestas odio. Interdum et malesuada fames.</p>
+                    <span class="section-label">LOOPING NOW PLEASE CHECK I HAVE MADE THE WEBSITE DYNAMIC</span>
+                    <h1 class="display-1 mb-4">EARLIER IT WAS STATIC WEBSITE. <span class="text-gradient">big day.</span></h1>
+                    {% for feature in features %}
+                    {% if feature.is_True ==     'True' %}
+                    <p>{{feature.details}}
+                        <br> <br>
+                    </p>
+                    {% endif %}
+                    {% endfor %}
                 </div>
             </div>
 
