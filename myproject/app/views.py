@@ -30,7 +30,7 @@ def index(request):
     feature4 = Feature()
     feature4.id = 3 
     feature4.name = 'For more information on production servers.'
-    feature4.isTrue = 'True'
+   
     feature4.details = 'We have wide range of wedding websites for all the couples of the c.'
     
     

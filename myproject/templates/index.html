@@ -165,6 +165,11 @@
                     <p>{{feature.details}}
                         <br> 
                     </p>
+                    {% elif feature.isTrue == 'False' %}
+                    <p> This has No rights to print details.</p>
+                    
+                    {% else %}
+                    <p> This has no details. </p>
                      {% endif %}
                     {% endfor %}
                 </div>
