@@ -69,5 +69,13 @@ def register(request):
 
     if password == password2:
        if User.objects.filter(email = email).exists():
-        messages.info(request, 'Email already used')  
+        messages.info(request, 'Email already exist')  
+        return redirect(request , 'register')
+       elif User.objects.filter(username = username):
+          messages.info(request , 'username alraedy in use!')
+          return redirect(request , 'register')
+       else:
+          user = User.object.create_user(username  = username , email =email , password = password)
+          user.save();
+          return redirect('login')
  return render(request , 'register.html' )
