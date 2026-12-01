@@ -1,0 +1,17 @@
+
+<h3>
+    Sign Up Below:
+</h3>
+
+<form method = 'post' action = 'register'>
+     {% csrf_token %}
+    <p> Username: </p>
+    <input type  = "text" name = "username" />
+    <p> Email:</p>
+    <input type="email" name = "email" />
+    <p> password</p>
+    <input type="password" name="password" />
+    <p>Confirm Password</p>
+    <input type="password" name = "password2"/>
+    <input type ="submit" name = "submit"/>
+</form>

@@ -3,7 +3,7 @@ from django.http import HttpResponse
 from .models import Feature
 
 # Create your views heres.
-def index(request):
+
     # context = {
     #     'name' : 'Paxil',
     #     'age' : 90,
@@ -48,7 +48,7 @@ def index(request):
     #Let's create another variable for database which is feature here:
 
 
-    
+def index(request):
     features = Feature.objects.all()
     return render(request ,'index.html' ,{'features' : features} ) 
 
@@ -56,3 +56,12 @@ def counter(request):
     text = request.POST['text']
     amount_of_words = len(text.split())
     return render(request, 'counter.html', {'amount': amount_of_words})
+
+def register(request):
+
+ if request.method == 'POST':
+    username = request.POST['username']
+    email = request.POST['email']
+    password = request.POST['password']
+    password2 = request.POST['password2']
+ return render(request , 'register.html' )
