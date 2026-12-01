@@ -1,8 +1,8 @@
 
-<h3>
-    Sign Up Below:
-</h3>
-
+<h3> Sign Up Below:</h3>
+{% for message in messages %}
+<h5> {{messages}}</h5>
+{% endfor %}
 <form method = 'post' action = 'register'>
      {% csrf_token %}
     <p> Username: </p>

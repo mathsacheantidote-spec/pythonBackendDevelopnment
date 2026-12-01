@@ -78,4 +78,7 @@ def register(request):
           user = User.object.create_user(username  = username , email =email , password = password)
           user.save();
           return redirect('login')
+    else : 
+       messages.info(request , "Password doesn't matched")
+       return render(request , 'register.html')
  return render(request , 'register.html' )
