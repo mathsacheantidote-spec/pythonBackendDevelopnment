@@ -161,11 +161,11 @@
                     <span class="section-label">LOOPING NOW PLEASE CHECK I HAVE MADE THE WEBSITE DYNAMIC</span>
                     <h1 class="display-1 mb-4">EARLIER IT WAS STATIC WEBSITE. <span class="text-gradient">big day.</span></h1>
                     {% for feature in features %}
-                    {% if feature.is_true == 'True' %}
+                     {% if feature.isTrue == 'True'  %}
                     <p>{{feature.details}}
-                        <br> <br>
+                        <br> 
                     </p>
-                    {% endif %}
+                     {% endif %}
                     {% endfor %}
                 </div>
             </div>

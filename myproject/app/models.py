@@ -5,4 +5,4 @@ class Feature :
     id : int
     name: str
     details : str
-    is_true: bool
+    is_True: bool
