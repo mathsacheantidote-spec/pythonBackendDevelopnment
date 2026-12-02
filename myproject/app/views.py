@@ -55,9 +55,10 @@ def index(request):
     return render(request ,'index.html' ,{'features' : features} ) 
 
 def counter(request):
-    text = request.POST['text']
-    amount_of_words = len(text.split())
-    return render(request, 'counter.html', {'amount': amount_of_words})
+   #  text = request.POST['text']
+   #  amount_of_words = len(text.split())
+   posts = [1,2,3,4,5,6,"tim" , "jim", "clairs"]
+   return render(request, 'counter.html', {'posts': posts})
 
 def register(request):
 
