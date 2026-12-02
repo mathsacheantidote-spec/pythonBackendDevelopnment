@@ -105,3 +105,6 @@ def login(request):
    else : 
 
     return render(request , 'login.html')
+
+def post(request , pk):
+   return render(request , 'post.html' , {'pk' : pk})
