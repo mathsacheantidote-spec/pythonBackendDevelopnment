@@ -6,5 +6,6 @@ def index(request):
     posts = Post.objects.all
     return render (request ,'index.html' , {'posts' : posts})
 
-def post(request):
+def post(request, pk):
+    posts = Post.object.get(id = pk)
     return render(request, 'post.html')
