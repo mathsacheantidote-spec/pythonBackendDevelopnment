@@ -17,4 +17,5 @@ def index(request):
         }
     else:
         data = {}
-    return render(request , 'index.html', {'data' : data, 'city': city})
+        city = ' '
+    return render(request , 'index.html', {'city' : city , 'data' : data})
